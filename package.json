@@ -16,18 +16,18 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@slack/bolt": "^5.1.0",
+    "@slack/bolt": "^5.2.0",
     "@slack/oauth": "^4.0.0",
     "pngjs": "^7.0.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.4",
-    "@slack/types": "^3.3.0",
-    "@types/node": "^26.6.6",
+    "@biomejs/biome": "^2.6.10",
+    "@slack/types": "^3.3.1",
+    "@types/node": "^26.6.11",
     "@types/pngjs": "^6.0.5",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@11.7.0",
   "engines": {
