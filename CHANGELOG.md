@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+
+- Node.js 22.24.0 or later is required, the release with the December 2026 security fixes. The container image is pinned to `node:22.24.0-alpine3.25` by digest.
+
 ## [1.0.0] - 2026-11-04
 
 First public release.
