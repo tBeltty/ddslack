@@ -14,7 +14,7 @@ The app does dice for D&D games in Slack and nothing else. Character sheets, ini
 
 ## Setting up
 
-Follow [Self-hosting](../docs/self-hosting.md) to create a Slack app of your own and run it locally with `pnpm dev`. You need Node.js 22 or later and pnpm.
+Follow [Self-hosting](../docs/self-hosting.md) to create a Slack app of your own and run it locally with `pnpm dev`. You need Node.js 22.24.0 or later and pnpm.
 
 ## Before you open a pull request
 

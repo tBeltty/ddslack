@@ -11,7 +11,7 @@
   <a href="https://github.com/tBeltty/ddslack/actions/workflows/github-code-scanning/codeql"><img src="https://github.com/tBeltty/ddslack/actions/workflows/github-code-scanning/codeql/badge.svg" alt="CodeQL"></a>
   <a href="https://github.com/tBeltty/ddslack/releases"><img src="https://img.shields.io/github/v/release/tBeltty/ddslack" alt="Latest release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/tBeltty/ddslack" alt="License: GPL-3.0-or-later"></a>
-  <img src="https://img.shields.io/badge/node-%3E%3D22-339933?logo=node.js&amp;logoColor=white" alt="Node.js 22 or later">
+  <img src="https://img.shields.io/badge/node-%3E%3D22.24.0-339933?logo=node.js&amp;logoColor=white" alt="Node.js 22.24.0 or later">
   <img src="https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&amp;logoColor=white" alt="TypeScript">
   <a href="https://ddslack.tbelt.online/slack/install"><img src="https://img.shields.io/badge/Add%20to-Slack-4A154B?logo=slack&amp;logoColor=white" alt="Add to Slack"></a>
 </p>
@@ -47,7 +47,7 @@ Workspaces that only allow apps from the Slack Marketplace cannot install it; th
 
 ## Development
 
-Requires Node.js 22 or later and pnpm.
+Requires Node.js 22.24.0 or later and pnpm.
 
 ```sh
 pnpm install
