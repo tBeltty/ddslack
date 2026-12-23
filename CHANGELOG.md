@@ -10,6 +10,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - Node.js 22.24.0 or later is required, the release with the December 2026 security fixes. The container image is pinned to `node:22.24.0-alpine3.25` by digest.
 
+### Security
+
+- `semver` is updated to 7.8.6, which fixes a published advisory. The app gets it through Slack's OAuth library.
+
 ## [1.0.0] - 2026-11-04
 
 First public release.
